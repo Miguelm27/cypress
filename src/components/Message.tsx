@@ -1,10 +1,5 @@
+const Message: React.FC = () => {
+  return <div role="p">hello</div>;
+};
 
-const Message:React.FC = () => {
-  return (
-    <div>
-      <p>hello</p>
-    </div>
-  )
-}
-
-export default Message
+export default Message;
